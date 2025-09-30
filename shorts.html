@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Homepage</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #D3D3D3;
+      padding: 0 1rem;
+      height: 60px;
+      width: 100%;
+      position: fixed;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo a {
+      color: #000;
+      text-decoration: none;
+    }
+
+    .logo span {
+      color: #ffdd57;
+    }
+
+    .nav img {
+      width: 50px;
+      height: auto;
+    }
+
+    .logo h2 {
+      font-size: 20px;
+      margin: 0;
+    }
+
+    .nav ul {
+      display: flex;
+      list-style: none;
+      margin: 10px;
+      padding: 20px;
+    }
+
+    .nav ul li {
+      margin: 0 10px;
+    }
+
+    .nav ul li a {
+      text-decoration: none;
+      color: #000;
+      font-size: 15px;
+      transition: 0.3s;
+    }
+
+    .nav ul li a:hover {
+      color: #d3d3d3;
+    }
+    
+    .cart-btn {
+      background: white;
+      border: none;
+      border-radius: 20px;
+      padding: 8px 16px;
+      font-size: 14px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+      margin-left: 15px;
+    }
+    
+    .cart-btn:hover {
+      background: #2d2d2d;
+      color: #fff;
+    }
+    
+    .cart-btn .count {
+      background: red;
+      color: #fff;
+      font-size: 12px;
+      border-radius: 50%;
+      padding: 2px 6px;
+      margin-left: 5px;
+    }
+
+    .sidebar {
+      width: 200px;
+      background: #2d2d2d;
+      color: #fff;
+      height: 100vh;
+      position: fixed;
+      top: 60px;
+      left: 0;
+      display: flex;
+      flex-direction: column;
+      padding: 15px 8px;
+    }
+
+    .sidebar h2 {
+      text-align: center;
+      margin-bottom: 15px;
+      font-size: 16px;
+      letter-spacing: 1px;
+      color: #ffdd57;
+    }
+
+    .sidebar a {
+      color: #fff;
+      padding: 8px 10px;
+      border-radius: 6px;
+      font-size: 13px;
+      transition: 0.3s;
+      display: block;
+    }
+
+    .sidebar a:hover {
+      background: #ffdd57;
+      color: #2d2d2d;
+    }
+
+    .content {
+      margin-left: 220px;
+      margin-top: 60px;
+      padding: 20px;
+    }
+
+    .hero {
+      text-align: center;
+      margin-bottom: 40px;
+      margin-top: 20px;
+    }
+
+    .hero img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
+
+    .product-section {
+      margin-bottom: 60px;
+    }
+
+    .product-section h1 {
+      text-align: center;
+      margin-bottom: 20px;
+      text-transform: uppercase;
+      font-size: 24px;
+      color: #2d2d2d;
+    }
+
+    .product-section h1::after {
+      content: "";
+      display: block;
+      width: 180px;
+      height: 2px;
+      background: #2d2d2d;
+      margin: 8px auto 0;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .card {
+      background: #D3D3D3;
+      border-radius: 15px;
+      padding: 15px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      transition: transform 0.2s ease;
+      text-align: center;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+
+    .card h3 {
+      margin: 5px 0;
+      font-size: 1.2rem;
+      color: #2d2d2d;
+    }
+
+    .card p {
+      margin: 0;
+      font-weight: bold;
+      font-size: 1rem;
+      color: black;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="nav">
+    <div class="logo">
+      <img src="logo.jpg" alt="logo">
+      <h2><a href="#">EVERYWEAR<span>.</span></a></h2>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="cart-btn">Cart <span class="count">0</span></button>
+  </div>
+
+  <div class="sidebar">
+    <h2>EVERYWEAR LIST:</h2>
+    <a href="#">T-SHIRTS</a>
+    <a href="#">SHORTS</a>
+    <a href="#">PANTS</a>
+    <a href="#">UNIFORMS</a>
+  </div>
+
+  <div class="content">
+    <div class="hero">
+      <img src="pic.png" alt="Hero Image">
+    </div>
+
+    <!-- T-SHIRTS -->
+    <div class="product-section">
+      <h1>T-SHIRTS</h1>
+      <div class="container">
+        <div class="card">
+          <img src="tshirt1.png" alt="Classic White Tee">
+          <h3>New Era LA Dodgers Primary Logo Tee</h3>
+          <p>₱ 240</p>
+        </div>
+        <div class="card">
+          <img src="tshirt2.png" alt="Graphic Print Tee">
+          <h3>Nike x Stussy Graffiti Splash T-Shirt</h3>
+          <p>₱ 240</p>
+        </div>
+        <div class="card">
+          <img src="tshirt3.png" alt="Black Oversized Tee">
+          <h3>Nike Dri-FIT Winner Stays T-Shirt</h3>
+          <p>₱ 240</p>
+        </div>
+        <div class="card">
+          <img src="tshirt4.png" alt="Vintage Style Tee">
+          <h3>Nike Stacked Graphic T-Shirt</h3>
+          <p>₱ 240</p>
+        </div>
+        <div class="card">
+          <img src="tshirt5.png" alt="Striped Tee">
+          <h3>Nike LeBron Witness T-Shirt</h3>
+          <p>₱ 240</p>
+        </div>
+        <div class="card">
+          <img src="tshirt6.png" alt="Logo Tee">
+          <h3>Nike Air Just Do It. Retro Tee</h3>
+          <p>₱ 800</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-section">
+      <h1>SHORTS</h1>
+      <div class="container">
+        <div class="card">
+          <img src="short1.jpg" alt="Los Angeles Dodgers Mesh Shorts">
+          <h3>Los Angeles Dodgers Mesh Shorts</h3>
+          <p>₱ 220</p>
+        </div>
+        <div class="card">
+          <img src="short2.jpg" alt="Adidas Essentials 3-Stripes Shorts">
+          <h3>Nike Jordan Jumpman Shorts</h3>
+          <p>₱ 220</p>
+        </div>
+        <div class="card">
+          <img src="short3.jpg" alt="Puma Training Shorts">
+          <h3>Nike Dri-FIT Woven Shorts</h3>
+          <p>₱ 220</p>
+        </div>
+        <div class="card">
+          <img src="short4.jpg" alt="Jordan Dri-FIT Air Fleece Shorts">
+          <h3>Stussy Stock Logo Black Shorts</h3>
+          <p>₱ 220</p>
+        </div>
+        <div class="card">
+          <img src="short5.jpg" alt="Under Armour Tech Mesh Shorts">
+          <h3>CFLSP Mesh Athletic Shorts</h3>
+          <p>₱ 220</p>
+        </div>
+        <div class="card">
+          <img src="short6.jpg" alt="Reebok Workout Ready Shorts">
+          <h3>Jordan Brand Graphic Mesh Shorts</h3>
+          <p>₱ 220</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-section">
+      <h1>PANTS</h1>
+      <div class="container">
+        <div class="card">
+          <img src="pants1.jpg" alt="Nike Dri-FIT Training Pants">
+          <h3>Black Ribbed Wide Leg Pants</h3>
+          <p>₱ 280</p>
+        </div>
+        <div class="card">
+          <img src="pants2.jpg" alt="Adidas Tiro 23 Track Pants">
+          <h3>Los Angeles Dodgers Logo Pants</h3>
+          <p>₱ 280</p>
+        </div>
+        <div class="card">
+          <img src="pants3.jpg" alt="Puma Essential Joggers">
+          <h3>Fear of God Essentials Logo Track Pants</h3>
+          <p>₱ 300</p>
+        </div>
+        <div class="card">
+          <img src="pants4.jpg" alt="Under Armour Challenger Pants">
+          <h3>H&M Tapered Cargo Pants</h3>
+          <p>₱ 280</p>
+        </div>
+        <div class="card">
+          <img src="pants5.jpg" alt="Jordan Jumpman Fleece Pants">
+          <h3>H&M Kids' Cargo Denim Joggers</h3>
+          <p>₱ 300</p>
+        </div>
+        <div class="card">
+          <img src="pants6.jpg" alt="Reebok Training Joggers">
+          <h3>H&M Cargo Drawstring Pants</h3>
+          <p>₱ 300</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-section">
+      <h1>UNIFORMS</h1>
+      <div class="container">
+        <div class="card">
+          <img src="uniform polo.png" alt="Classic School Uniform">
+          <h3> School Uniform Polo</h3>
+          <p>₱ 250</p>
+        </div>
+        <div class="card">
+          <img src="uniform pants2.png" alt="pants2" />
+          <h3>School Uniform Pants</h3>
+          <p>₱ 350</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</body>
+
+</html>
